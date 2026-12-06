@@ -12,10 +12,11 @@
 </p>
 
 <p align="center">
+  <a href="https://vardir.no/?lang=en">Website</a> ·
   <a href="https://github.com/vardirhq?tab=repositories">Projects</a> ·
-  <a href="https://github.com/vardirhq/skald">Skald</a> ·
-  <a href="https://github.com/vardirhq/vitni">Vitni</a> ·
-  <a href="https://github.com/vardirhq/sindri-engine">Sindri</a>
+  <a href="https://github.com/vardirhq/sindri-engine">Sindri</a> ·
+  <a href="https://vardirhq.github.io/borough/">Play Borough</a> ·
+  <a href="https://github.com/vardirhq/skald">Skald</a>
 </p>
 
 ---
@@ -40,6 +41,26 @@ We build the kind of tools we want to exist: software that respects the machine 
 <tr>
 <td width="50%" valign="top">
 
+### [Sindri](https://github.com/vardirhq/sindri-engine)
+
+A Rust-powered 2D and 3D game engine with a native visual editor, the Decay gameplay language and the responsive Weave UI system. Targets desktops, WebGPU browsers and, increasingly, phones; real games built on it decide what counts as done.
+
+`Rust` `game-engine` `WebGPU`
+
+</td>
+<td width="50%" valign="top">
+
+### [Borough](https://github.com/vardirhq/borough)
+
+A calm city builder for phones and desktops, made with Sindri. Lay roads, zone land, bring power and water, and watch the borough grow from hamlet to city. [Play it in the browser](https://vardirhq.github.io/borough/).
+
+`game` `Sindri` `WebGPU`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [Skald](https://github.com/vardirhq/skald)
 
 A local-first Markdown knowledge base where the vault remains a folder of files you own. Semantic documents, threads, backlinks, graph navigation, extensions, GitHub context, Mermaid diagrams, local history, and encrypted multi-device sync.
@@ -49,22 +70,22 @@ A local-first Markdown knowledge base where the vault remains a folder of files 
 </td>
 <td width="50%" valign="top">
 
-### [Vitni](https://github.com/vardirhq/vitni)
+### [Sky Linux](https://github.com/vardirhq/sky-linux)
 
-A structured investigation workspace for turning entities, relationships, evidence, sources, assertions, chronology, and review decisions into defensible case knowledge.
+An open-source Linux desktop client for Telia Sky and other Jottacloud-based services: browse files, two-way sync, upload-only backups and a background daemon. Independent; not affiliated with Telia or Jottacloud.
 
-`investigation` `OSINT` `local-first`
+`Linux` `Tauri` `sync`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [Sindri](https://github.com/vardirhq/sindri-engine)
+### [Varde](https://github.com/vardirhq/varde)
 
-A 2D game engine and editor stack written around a Rust engine core, Lua gameplay scripting, `wgpu` rendering, physics, scene tooling, and optional local AI-assisted workflows.
+A native Android command center for developers who coordinate AI-assisted work from their phones: an explained inbox, pull request review and merge, CI logs, products, missions and handovers to coding agents.
 
-`Rust` `game-engine` `tooling`
+`Android` `GitHub` `developer-tools`
 
 </td>
 <td width="50%" valign="top">
@@ -80,20 +101,20 @@ Local-first business software for Norwegian freelancers and small businesses, co
 <tr>
 <td width="50%" valign="top">
 
-### [GESH](https://github.com/vardirhq/generic-encrypted-sync-hub)
+### [Vitni](https://github.com/vardirhq/vitni)
 
-A generic encrypted synchronization relay. Clients encrypt their data before it leaves the device; the relay moves encrypted state without receiving the content key.
+A structured investigation workspace for turning entities, relationships, evidence, sources, assertions, chronology, and review decisions into defensible case knowledge.
 
-`sync` `encryption` `infrastructure`
+`investigation` `OSINT` `local-first`
 
 </td>
 <td width="50%" valign="top">
 
-### [Hodd](https://github.com/vardirhq/hodd)
+### [Startpage](https://github.com/vardirhq/startpage)
 
-A collection companion built around ownership, discovery, missing items, metadata, and the history of a collection rather than reducing everything to another inventory spreadsheet.
+A new tab page with opinions: a pixel-art sky, tasks, weather, a moon that knows its phase, and a choice of voices that rewrite the whole page. No account, no tracking. [Try it](https://start.vardir.no/).
 
-`collections` `metadata` `app`
+`browser` `PWA` `privacy`
 
 </td>
 </tr>
@@ -101,7 +122,7 @@ A collection companion built around ownership, discovery, missing items, metadat
 
 ### More from the workshop
 
-[**Deploid**](https://github.com/vardirhq/deploid) turns web projects into installable Android applications · [**Edda**](https://github.com/vardirhq/edda) explores visual design tooling for terminal interfaces · [**Cleanroom**](https://github.com/vardirhq/cleanroom) tackles Android cleanup · [**Searchy**](https://github.com/vardirhq/searchy) explores desktop search · and the repositories contain plenty of smaller utilities and experiments that escaped the perfectly reasonable fate of remaining weekend ideas.
+[**Spor**](https://github.com/vardirhq/spor) is an offline journal for repairs and other physical work · [**Fallback Manual**](https://github.com/vardirhq/fallback-manual) is a fully offline emergency reference for Android · [**GESH**](https://github.com/vardirhq/generic-encrypted-sync-hub) is a zero-knowledge sync relay · [**Hodd**](https://github.com/vardirhq/hodd) is a private home for the things you collect · [**Deploid**](https://github.com/vardirhq/deploid) turns web projects into installable Android applications · [**Tessegrain**](https://github.com/vardirhq/tessegrain) tests programmable pixel art for AI agents · [**RE:CODE**](https://github.com/vardirhq/re-code) explores JavaScript and TypeScript projects in the browser · and the repositories contain plenty of smaller utilities and experiments that escaped the perfectly reasonable fate of remaining weekend ideas.
 
 ## The workshop
 
