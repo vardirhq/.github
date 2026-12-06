@@ -16,6 +16,7 @@
   <a href="https://github.com/vardirhq?tab=repositories">Projects</a> ·
   <a href="https://github.com/vardirhq/sindri-engine">Sindri</a> ·
   <a href="https://vardirhq.github.io/borough/">Play Borough</a> ·
+  <a href="https://vardirhq.github.io/kyst/">Kyst</a> ·
   <a href="https://github.com/vardirhq/skald">Skald</a>
 </p>
 
@@ -61,6 +62,15 @@ A calm city builder for phones and desktops, made with Sindri. Lay roads, zone l
 <tr>
 <td width="50%" valign="top">
 
+### [Kyst](https://github.com/vardirhq/kyst)
+
+The Norwegian coast, right now: wind, rain, snow, daylight and live northern lights over real terrain, with the lights of every town at night and a slider through the next 48 hours. [Open the map](https://vardirhq.github.io/kyst/).
+
+`map` `weather` `Canvas`
+
+</td>
+<td width="50%" valign="top">
+
 ### [Skald](https://github.com/vardirhq/skald)
 
 A local-first Markdown knowledge base where the vault remains a folder of files you own. Semantic documents, threads, backlinks, graph navigation, extensions, GitHub context, Mermaid diagrams, local history, and encrypted multi-device sync.
@@ -68,6 +78,8 @@ A local-first Markdown knowledge base where the vault remains a folder of files 
 `knowledge` `local-first` `desktop`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Sky Linux](https://github.com/vardirhq/sky-linux)
@@ -77,8 +89,6 @@ An open-source Linux desktop client for Telia Sky and other Jottacloud-based ser
 `Linux` `Tauri` `sync`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Varde](https://github.com/vardirhq/varde)
@@ -88,6 +98,8 @@ A native Android command center for developers who coordinate AI-assisted work f
 `Android` `GitHub` `developer-tools`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Fattern](https://github.com/vardirhq/fattern)
@@ -97,8 +109,6 @@ Local-first business software for Norwegian freelancers and small businesses, co
 `business` `Norway` `local-first`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### [Vitni](https://github.com/vardirhq/vitni)
@@ -108,6 +118,8 @@ A structured investigation workspace for turning entities, relationships, eviden
 `investigation` `OSINT` `local-first`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [Startpage](https://github.com/vardirhq/startpage)
